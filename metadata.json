@@ -1,0 +1,7 @@
+{
+  "name": "Solstice Events - Tech Conference Check-In & Badge System",
+  "description": "Event check-in and asynchronous badge printing simulation for Solstice Events Co.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,40 @@
+import { Attendee } from '../types';
+
+export const INITIAL_ATTENDEES: Attendee[] = [
+  {
+    id: 'ATT-101',
+    name: 'John Smith',
+    status: 'NOT CHECKED IN',
+    currentRequestId: null,
+    company: 'CloudWave Technologies',
+    role: 'Lead Cloud Architect',
+    passType: 'VIP Full Access',
+    email: 'john.smith@cloudwave.tech',
+    tableOrTrack: 'Track A - Cloud & Distributed Systems',
+    avatarColor: 'from-blue-600 to-indigo-600',
+  },
+  {
+    id: 'ATT-102',
+    name: 'Mary Jones',
+    status: 'NOT CHECKED IN',
+    currentRequestId: null,
+    company: 'Apex AI Labs',
+    role: 'Senior Machine Learning Engineer',
+    passType: 'General Admission',
+    email: 'mary.jones@apexlabs.io',
+    tableOrTrack: 'Track B - Applied AI & LLMs',
+    avatarColor: 'from-purple-600 to-pink-600',
+  },
+  {
+    id: 'ATT-103',
+    name: 'David Williams',
+    status: 'NOT CHECKED IN',
+    currentRequestId: null,
+    company: 'CyberPulse Security',
+    role: 'Chief Information Security Officer',
+    passType: 'Keynote Speaker',
+    email: 'david.williams@cyberpulse.com',
+    tableOrTrack: 'Grand Ballroom - Main Stage',
+    avatarColor: 'from-amber-600 to-rose-600',
+  },
+];
